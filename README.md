@@ -1,0 +1,15 @@
+# Small Hours · Godot 4.6 examples
+
+The illustrated editions with hand-drawn assets are on [yaotao3000.itch.io](https://yaotao3000.itch.io/). The [eight-system bundle](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale) costs $14.90 through 00:00 on Dec 20, 2026 Beijing time (16:00 UTC on Dec 19).
+
+These five MIT-licensed projects use geometric placeholder art. Download a release ZIP, extract it, import `project.godot` in Godot 4.6, and press F5.
+
+| Free example | What to try |
+| --- | --- |
+| [World map](https://github.com/yaotao3000/godot-world-map-free) | Preview a route, then open the bridge-pass scene to unlock East Gate. |
+| [Shop and inventory](https://github.com/yaotao3000/godot-4-shop-inventory-free) | Sell out a shelf, receive a delivery, and fill an order. |
+| [Dialogue and quest log](https://github.com/yaotao3000/godot-4-dialogue-quest-free) | Choose a route at the ferry and see the journal change. |
+| [2D combat loop](https://github.com/yaotao3000/godot-4-2d-combat-loop-free) | Time a hit and watch the target’s immunity timer. |
+| [Pause and settings menu](https://github.com/yaotao3000/godot-4-pause-settings-menu-free) | Pause the scene, discard a volume preview, and restore settings after a restart. |
+
+AI assisted code and documentation. Each repository records how its example and artwork were made.
