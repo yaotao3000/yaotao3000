@@ -2,7 +2,7 @@
 
 The illustrated editions with hand-drawn assets are on [yaotao3000.itch.io](https://yaotao3000.itch.io/). The [eight-system bundle](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale) costs $14.90 through 00:00 on Dec 20, 2026 Beijing time (16:00 UTC on Dec 19).
 
-These eight MIT-licensed projects use geometric placeholder art. Download a release ZIP, extract it, import `project.godot` in Godot 4.6, and press F5.
+These nine MIT-licensed projects use geometric placeholder art. Download a release ZIP, extract it, import `project.godot` in Godot 4.6, and press F5.
 
 | Free example | What to try |
 | --- | --- |
@@ -14,5 +14,6 @@ These eight MIT-licensed projects use geometric placeholder art. Download a rele
 | [Inventory and equipment](https://github.com/yaotao3000/godot-4-inventory-equipment-free) | Swap three equipment slots, recalculate stats, and restore the loadout after a restart. |
 | [Top-down controller and camera](https://github.com/yaotao3000/godot-4-2d-controller-camera-free) | Slide along a wall and check where the smooth follow camera stops at 1× and 1.4×. |
 | [RPG HUD theme](https://github.com/yaotao3000/godot-4-rpg-hud-theme-free) | Take a shield-first hit, spend stamina, and refill three native progress bars. |
+| [Save, load and checkpoint recovery](https://github.com/yaotao3000/godot-4-save-load-checkpoint-free) | Save in two scenes and recover the previous room and inventory from a damaged demo save. |
 
 AI assisted code and documentation. Each repository records how its example and artwork were made.
