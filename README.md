@@ -2,6 +2,8 @@
 
 The illustrated editions with hand-drawn assets are on [yaotao3000.itch.io](https://yaotao3000.itch.io/). The [eight-system bundle](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale) costs $14.90 through 00:00 on Dec 20, 2026 Beijing time (16:00 UTC on Dec 19).
 
+[Godot 4 UI & Menus Bundle](https://itch.io/s/231394/godot-4-ui-menus-bundle-6-kits-dispatch-ui-5-tools) includes Dispatch UI and five runnable tools for $9.90 through Dec 31, 2026 at 15:59 UTC.
+
 These nine MIT-licensed projects use geometric placeholder art. Download a release ZIP, extract it, import `project.godot` in Godot 4.6, and press F5.
 
 | Free example | What to try |
