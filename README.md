@@ -1,6 +1,6 @@
 # Small Hours · Godot 4.6 examples
 
-The illustrated editions with hand-drawn assets are on [yaotao3000.itch.io](https://yaotao3000.itch.io/). The [eight-system bundle](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale) costs $14.90 through 00:00 on Dec 20, 2026 Beijing time (16:00 UTC on Dec 19).
+The illustrated editions with hand-drawn assets are on [yaotao3000.itch.io](https://yaotao3000.itch.io/). [35 Godot 4.6 RPG Systems in 8 Packs ($14.90 through Dec 19)](https://itch.io/s/230500/35-godot-4-rpg-systems-gdscript-pngsvg-1490). The sale ends at 16:00 UTC on Dec 19 (00:00 Beijing time on Dec 20).
 
 [Godot 4 UI & Menus Bundle](https://itch.io/s/231394/godot-4-ui-menus-bundle-6-kits-dispatch-ui-5-tools) includes Dispatch UI and five runnable tools for $9.90 through Dec 31, 2026 at 15:59 UTC.
 
