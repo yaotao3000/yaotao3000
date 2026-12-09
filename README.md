@@ -1,14 +1,15 @@
-# Small Hours · Game UI, RPG icons and Godot 4.6 examples
+# Small Hours · Game assets and Godot 4.6 examples
 
-[Game UI & RPG Icons Free Pack](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) includes a runnable Dark Slate Gold UI theme and 40 vector icons under MIT.
+## 4-Pillar Free Starter Suite
 
-| Free samples and complete packs | Where to start |
-| --- | --- |
-| [Cozy & RPG UI SFX (50 Free / 250 Full)](https://github.com/yaotao3000/cozy-rpg-ui-sfx-free-50) | 50 MIT-licensed WAV and OGG cues. [Try the browser soundboard](https://small-hours-assets.vercel.app/assets/cozy-rpg-ui-sfx/soundboard.html) or get all 250 for $3.90 [on itch.io](https://yaotao3000.itch.io/rpg-status-effect-icons). |
-| [Complete RPG Game UI Kit](https://yaotao3000.itch.io/crafting-recipe-ui-icons) | One free theme. Six themes in the $3.90 edition. |
-| [500 Vector RPG Icons](https://yaotao3000.itch.io/inventory-filter-icons) | 40 free icons. All 500 designs with editable SVGs for $4.90. |
-| [Dispatch UI](https://yaotao3000.itch.io/dispatch-ui) | Try the [free Paper style](https://github.com/yaotao3000/dispatch-ui-free). The 30-style kit is $4.90. |
-| [Exploration Map Markers](https://yaotao3000.itch.io/exploration-map-markers) | 48 marker designs in three palettes for $2.90. |
+| Pillar | Free starter | Complete pack |
+| --- | --- | --- |
+| UI | [One Dark Slate Gold theme](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) | [Complete RPG Game UI Kit · 6 themes · $3.90](https://yaotao3000.itch.io/crafting-recipe-ui-icons) |
+| Icons | [40 vector RPG icons](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) | [500 Vector RPG Icons · $4.90](https://yaotao3000.itch.io/inventory-filter-icons) |
+| SFX | [50 WAV and OGG cues](https://github.com/yaotao3000/cozy-rpg-ui-sfx-free-50) · [Soundboard](https://small-hours-assets.vercel.app/assets/cozy-rpg-ui-sfx/soundboard.html) | [250 Cozy & RPG UI SFX · $3.90](https://yaotao3000.itch.io/rpg-status-effect-icons) |
+| Fonts | [Alder Pixel and Wayfarer Bold](https://github.com/yaotao3000/pixel-rpg-game-fonts-free-2) · [Font tester](https://small-hours-assets.vercel.app/assets/pixel-rpg-game-fonts/tester.html) | [8 Pixel & RPG Game Fonts · $3.90](https://yaotao3000.itch.io/resource-meter-icons) |
+
+Also available: [Dispatch UI, 30 styles · $4.90](https://yaotao3000.itch.io/dispatch-ui) and [Exploration Map Markers, 48 designs · $2.90](https://yaotao3000.itch.io/exploration-map-markers).
 
 ## Godot 4.6 projects
 
