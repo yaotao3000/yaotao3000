@@ -1,4 +1,15 @@
-# Small Hours · Godot 4.6 examples
+# Small Hours · Game UI, RPG icons and Godot 4.6 examples
+
+[Game UI & RPG Icons Free Pack](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) includes a runnable Dark Slate Gold UI theme and 40 vector icons under MIT.
+
+| Art pack | Where to start |
+| --- | --- |
+| [Complete RPG Game UI Kit](https://yaotao3000.itch.io/crafting-recipe-ui-icons) | One free theme. Six themes in the $3.90 edition. |
+| [500 Vector RPG Icons](https://yaotao3000.itch.io/inventory-filter-icons) | 40 free icons. All 500 designs with editable SVGs for $4.90. |
+| [Dispatch UI](https://yaotao3000.itch.io/dispatch-ui) | Try the [free Paper style](https://github.com/yaotao3000/dispatch-ui-free). The 30-style kit is $4.90. |
+| [Exploration Map Markers](https://yaotao3000.itch.io/exploration-map-markers) | 48 marker designs in three palettes for $2.90. |
+
+## Godot 4.6 projects
 
 The illustrated editions with hand-drawn assets are on [yaotao3000.itch.io](https://yaotao3000.itch.io/). [35 Godot 4.6 RPG Systems in 8 Packs ($14.90 through Dec 19)](https://itch.io/s/230500/35-godot-4-rpg-systems-gdscript-pngsvg-1490). The sale ends at 16:00 UTC on Dec 19 (00:00 Beijing time on Dec 20).
 
