@@ -2,8 +2,9 @@
 
 [Game UI & RPG Icons Free Pack](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) includes a runnable Dark Slate Gold UI theme and 40 vector icons under MIT.
 
-| Art pack | Where to start |
+| Free samples and complete packs | Where to start |
 | --- | --- |
+| [Cozy & RPG UI SFX (50 Free / 250 Full)](https://github.com/yaotao3000/cozy-rpg-ui-sfx-free-50) | 50 MIT-licensed WAV and OGG cues. [Try the browser soundboard](https://small-hours-assets.vercel.app/assets/cozy-rpg-ui-sfx/soundboard.html) or get all 250 for $3.90 [on itch.io](https://yaotao3000.itch.io/rpg-status-effect-icons). |
 | [Complete RPG Game UI Kit](https://yaotao3000.itch.io/crafting-recipe-ui-icons) | One free theme. Six themes in the $3.90 edition. |
 | [500 Vector RPG Icons](https://yaotao3000.itch.io/inventory-filter-icons) | 40 free icons. All 500 designs with editable SVGs for $4.90. |
 | [Dispatch UI](https://yaotao3000.itch.io/dispatch-ui) | Try the [free Paper style](https://github.com/yaotao3000/dispatch-ui-free). The 30-style kit is $4.90. |
