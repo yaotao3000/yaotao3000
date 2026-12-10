@@ -1,3 +1,5 @@
+[Free 4-in-1 RPG Starter Pack](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts) · Download one free ZIP or unlock all 5,600+ files in the Complete Pro Suite for $9.90 (save 40%).
+
 # Small Hours · Game assets and Godot 4.6 examples
 
 ## 4-Pillar Free Starter Suite
