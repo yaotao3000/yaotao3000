@@ -2,6 +2,8 @@
 
 # Small Hours · Game assets and Godot 4.6 examples
 
+[Fantasy RPG SFX (60 Free / 300 Full)](https://github.com/yaotao3000/fantasy-rpg-sfx-free-60) · [Live soundboard](https://small-hours-assets.vercel.app/assets/fantasy-rpg-sfx/soundboard.html) · [Complete 300 sounds · $3.90](https://yaotao3000.itch.io/fantasy-rpg-sfx)
+
 ## 4-Pillar Free Starter Suite
 
 | Pillar | Free starter | Complete pack |
