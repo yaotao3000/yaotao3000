@@ -8,6 +8,8 @@ Pick a scene to build. Try the assets in your browser, then take the source file
 | Free project on GitHub | Inside the starter | Try it online |
 | --- | --- | --- |
 | [Sci-Fi & Cyberpunk](https://github.com/yaotao3000/free-scifi-cyberpunk-starter) | Cyan HUD, 32 icons, two illustrations and 40 stereo cues | [Run the bridge](https://small-hours-assets.vercel.app/scifi-starter-pack#bridge) |
+| [RPG screen transitions](https://github.com/yaotao3000/rpg-screen-transitions-free) | 6 HD masks, 4 stereo cues and Godot, Unity, Ren'Py & WebGL examples | [Try a transition](https://small-hours-assets.vercel.app/scene-transition-icons) |
+| [RPG inventory icons](https://github.com/yaotao3000/rpg-icons-600-free-starter) | 60 SVG designs, 5 rarity frames, an RPG Maker sheet and a Godot backpack | [Preview the icons](https://small-hours-assets.vercel.app/inventory-filter-icons) |
 | [The Midnight Inn](https://github.com/yaotao3000/midnight-inn-vtt-maps-free) | Two layouts, a handout and five inn sounds | [Explore the tabletop](https://small-hours-assets.vercel.app/midnight-inn#tabletop) |
 | [Late Night Store](https://github.com/yaotao3000/late-night-store-2d-assets-free) | Convenience store art and ambience | [Preview the entrance](https://small-hours-assets.vercel.app/late-night-store#entrance-preview) |
 | [Fantasy World Biomes](https://github.com/yaotao3000/fantasy-world-biomes-free) | Three illustrated biomes and four ambient cues | [Compare landscapes](https://small-hours-assets.vercel.app/world-map-terrain-symbols#biomes) |
