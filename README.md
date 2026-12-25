@@ -2,7 +2,18 @@
 
 Pick a scene to build. Try the assets in your browser, then take the source files into your engine.
 
-**[Sci-Fi Command Deck](https://small-hours-assets.vercel.app/scifi-starter-pack#bridge)** · [Free Sci-Fi starter / $9.90 Pro](https://yaotao3000.itch.io/free-scifi-cyberpunk-starter-pack)  
+## Boutique v2.0 Flagships (Dec 2026 · Godot 4.7 & Unity 6 URP Verified)
+
+Try our museum-grade 2K PBR 3D kits and ear-audited orchestral game music directly in your browser — every flagship includes a **free commercial starter ZIP**:
+
+| Release | Interactive Browser Lab | Free Commercial Starter & Full Kit |
+| --- | --- | --- |
+| **Cozy Fantasy Tavern & Alchemy 3D Diorama v2.0** (7 pieces · 70k tris · Godot 4.7 + Unity 6 URP) | [Spin 360° Live](https://small-hours-assets.vercel.app/assets/demos/tavern-diorama-v2-lab/) | [Free Alchemy Workbench + Full Kit ($19.99)](https://yaotao3000.itch.io/cozy-fantasy-tavern-alchemy-diorama-v2) · [Details](https://small-hours-assets.vercel.app/tavern-alchemy-diorama-v2) |
+| **Animated RPG Heroes & Bosses v2.0** (4 rigged characters · 16 clips · Unity 6 URP + Godot 4.7 demo) | [Mage](https://small-hours-assets.vercel.app/assets/demos/mage-v2-lab/) · [Goblin](https://small-hours-assets.vercel.app/assets/demos/goblin-v2-lab/) · [Golem](https://small-hours-assets.vercel.app/assets/demos/golem-v2-lab/) · [Rogue](https://small-hours-assets.vercel.app/assets/demos/rogue-v2-lab/) | [Free Rigged Goblin + Full Pack ($14.99)](https://yaotao3000.itch.io/animated-stylized-rpg-heroes-bosses-v2) · [Details](https://small-hours-assets.vercel.app/animated-rpg-heroes-v2) |
+| **Cozy Fantasy & RPG Game Music Vol. 1** (8 full themes · 13m 43s · 48 kHz WAV + MP3 + engine scripts) | [Listen Live in Browser](https://small-hours-assets.vercel.app/assets/demos/rpg-music-vol1-lab/) | [3 Free Full Tracks + Complete Vol. 1 ($7.99)](https://yaotao3000.itch.io/cozy-fantasy-rpg-music-vol-1) · [Details](https://small-hours-assets.vercel.app/cozy-fantasy-rpg-music-vol1) |
+| **14-Hero Stylized 2K PBR 3D Craft v2.0** (11 hero props + 3 rigged bosses · 14 live 360° labs) | [Inspect All 14 Models](https://small-hours-assets.vercel.app/hero-craft-v2) | [Free Rigged Slime King](https://yaotao3000.itch.io/free-animated-3d-emerald-slime-king-v2) · [Full 14-Hero Pack ($14.99)](https://yaotao3000.itch.io/small-hours-14-hero-3d-craft-collection-v2) |
+
+**[Sci-Fi Command Deck](https://small-hours-assets.vercel.app/scifi-starter-pack#bridge)** · [Free Sci-Fi starter / $2.99 Pro](https://yaotao3000.itch.io/free-scifi-cyberpunk-starter-pack)  
 **[Fantasy RPG starter](https://small-hours-assets.vercel.app/rpg-starter-suite)** · [Free RPG starter / $9.90 Pro](https://yaotao3000.itch.io/small-hours-indie-rpg-starter-suite-ui-icons-sfx-fonts)
 
 | Free project on GitHub | Inside the starter | Try it online |
@@ -49,7 +60,7 @@ AI assisted code and documentation. Each repository records how its example and 
 
 ## Small Hours Stylized 3D & Free Indie Game Assets
 
-Explore our **procedural Blender stylized 3D worlds** (clean 2 m modular snap grid, 2K PBR) and **15+ playable browser demos**:
+Explore our **stylized Blender 2K PBR 3D worlds** (clean 2 m modular snap grid, 2K PBR) and **15+ playable browser demos**:
 
 - **Free v2.0 3D Hero Prop ZIP (24.4 MB)**: [Vintage Chrome Espresso Machine v2.0 (GLB + FBX + 2K PBR + Unity 6.3 URP)](https://small-hours-assets.vercel.app/free#espresso-v2-starter) · [Spin 360° Live](https://small-hours-assets.vercel.app/assets/demos/espresso-v2-lab/)
 - **Free $0 3D Starter on Fab**: [Free Sci-Fi Space Station Starter (12 Modular 3D Assets)](https://www.fab.com/listings/3a322bdc-cebf-4e52-8cbf-374d85d9b03e)
