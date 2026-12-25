@@ -13,10 +13,10 @@ Pick a scene to build. Try the assets in your browser, then take the source file
 | [The Midnight Inn](https://github.com/yaotao3000/midnight-inn-vtt-maps-free) | Two layouts, a handout and five inn sounds | [Explore the tabletop](https://small-hours-assets.vercel.app/midnight-inn#tabletop) |
 | [Late Night Store](https://github.com/yaotao3000/late-night-store-2d-assets-free) | Convenience store art and ambience | [Preview the entrance](https://small-hours-assets.vercel.app/late-night-store#entrance-preview) |
 | [Fantasy World Biomes](https://github.com/yaotao3000/fantasy-world-biomes-free) | Three illustrated biomes and four ambient cues | [Compare landscapes](https://small-hours-assets.vercel.app/world-map-terrain-symbols#biomes) |
-| [Fantasy RPG SFX](https://github.com/yaotao3000/fantasy-rpg-sfx-free-60) | 60 sounds in WAV and OGG | [Play 60 cues](https://small-hours-assets.vercel.app/assets/fantasy-rpg-sfx/soundboard) |
+| [Fantasy RPG SFX](https://github.com/yaotao3000/fantasy-rpg-sfx-free-60) | 60 sounds in WAV and OGG | [Play live soundboard](https://small-hours-assets.vercel.app/assets/demos/fantasy-sfx-lab/) |
 | [RPG interface](https://github.com/yaotao3000/game-ui-rpg-icons-free-pack) | Dark Slate Gold theme and 40 vector icons | [See 600 icons and try 60 free](https://small-hours-assets.vercel.app/inventory-filter-icons) |
-| [Cozy UI SFX](https://github.com/yaotao3000/cozy-rpg-ui-sfx-free-50) | 50 menu and interaction cues | [Play 50 cues](https://small-hours-assets.vercel.app/assets/cozy-rpg-ui-sfx/soundboard) |
-| [Game fonts](https://github.com/yaotao3000/pixel-rpg-game-fonts-free-2) | Alder Pixel and Wayfarer Bold | [Test four fonts from the 16-font set](https://small-hours-assets.vercel.app/resource-meter-icons#font-tester) |
+| [Cozy UI SFX](https://github.com/yaotao3000/cozy-rpg-ui-sfx-free-50) | 50 menu and interaction cues | [Play live shop & soundboard](https://small-hours-assets.vercel.app/assets/demos/cozy-sfx-lab/) |
+| [Game fonts](https://github.com/yaotao3000/pixel-rpg-game-fonts-free-2) | Alder Pixel and Wayfarer Bold | [Test fonts in the Pixel Font Lab](https://small-hours-assets.vercel.app/assets/demos/pixel-fonts-lab/) |
 | [Dispatch UI](https://github.com/yaotao3000/dispatch-ui-free) | Paper theme and menu navigation | [Inspect the kit](https://small-hours-assets.vercel.app/dispatch-ui) |
 | [Afterword](https://github.com/yaotao3000/visual-novel-ui-backgrounds-free) | A dialogue theme, two backdrops and eight sounds | [Compose a dialogue scene](https://small-hours-assets.vercel.app/visual-novel-ui#studio) |
 | [Same Place](https://github.com/yaotao3000/small-town-vn-backgrounds-free) | Two locations and four sounds | [Switch time of day](https://small-hours-assets.vercel.app/same-place#studio) |
@@ -27,7 +27,7 @@ Check each repository’s license and attribution notes before shipping. Some pr
 
 ## Godot 4.6 projects
 
-The illustrated editions are on [yaotao3000.itch.io](https://yaotao3000.itch.io/). [35 Godot 4.6 RPG Systems in 8 Packs ($14.90 through Dec 19)](https://itch.io/s/230500/35-godot-4-rpg-systems-gdscript-pngsvg-1490). The sale ends at 16:00 UTC on Dec 19 (00:00 Beijing time on Dec 20).
+The illustrated editions are on [yaotao3000.itch.io](https://yaotao3000.itch.io/) and in the [Small Hours Asset Catalog](https://small-hours-assets.vercel.app/collections).
 
 [Godot 4 UI & Menus Bundle](https://itch.io/s/231394/godot-4-ui-menus-bundle-6-kits-dispatch-ui-5-tools) includes Dispatch UI and five runnable tools for $9.90 through Dec 31, 2026 at 15:59 UTC.
 
@@ -47,14 +47,15 @@ These nine MIT-licensed projects use geometric placeholder art. Download a relea
 
 AI assisted code and documentation. Each repository records how its example and artwork were made.
 
-## Small Hours 0% AI 3D & Free Indie Game Assets
+## Small Hours Stylized 3D & Free Indie Game Assets
 
-Explore our **100% procedural, 0% AI stylized 3D worlds** (clean 2 m modular snap grid, 2K PBR) and **15 playable browser demos**:
+Explore our **procedural Blender stylized 3D worlds** (clean 2 m modular snap grid, 2K PBR) and **15+ playable browser demos**:
 
+- **Free v2.0 3D Hero Prop ZIP (24.4 MB)**: [Vintage Chrome Espresso Machine v2.0 (GLB + FBX + 2K PBR + Unity 6.3 URP)](https://small-hours-assets.vercel.app/free#espresso-v2-starter) · [Spin 360° Live](https://small-hours-assets.vercel.app/assets/demos/espresso-v2-lab/)
 - **Free $0 3D Starter on Fab**: [Free Sci-Fi Space Station Starter (12 Modular 3D Assets)](https://www.fab.com/listings/3a322bdc-cebf-4e52-8cbf-374d85d9b03e)
 - **Stylized 3D Worlds ($14.99–$16.99 on Fab)**: [Small Hours on Fab](https://www.fab.com/sellers/Small%20Hours) — [Medieval Dungeon & Tavern](https://small-hours-assets.vercel.app/medieval-dungeon-tavern) · [Gothic Cathedral & Manor](https://small-hours-assets.vercel.app/gothic-cathedral-manor) · [Pirate Harbor & Ships](https://small-hours-assets.vercel.app/pirate-harbor-ships) · [24 RPG Characters & Minis](https://small-hours-assets.vercel.app/rpg-characters-minis)
 - **Technical Guides**:
   - [How to Snap 2m Modular 3D Assets in Godot 4 & Blender](https://small-hours-assets.vercel.app/guides/godot-4-modular-3d-grid-snapping)
   - [Importing Stylized 3D Modular Kits into Unity URP (2K PBR)](https://small-hours-assets.vercel.app/guides/unity-urp-glb-fbx-import-2k-pbr)
-  - [Free 0% AI Stylized 3D Assets & Playable RPG UI Directory](https://small-hours-assets.vercel.app/guides/zero-ai-stylized-3d-game-assets-free)
-- **Playable RPG UI & Icons (itch.io)**: [15 Free Browser Demos](https://small-hours-assets.vercel.app/playground) · [5-Pack Complete RPG & UI Bundle ($19.99, Save 64%)](https://itch.io/s/236918/small-hours-complete-rpg-ui-creator-bundle-5-packs)
+  - [Free Stylized 3D Assets & Playable RPG UI Directory](https://small-hours-assets.vercel.app/guides/zero-ai-stylized-3d-game-assets-free)
+- **Playable RPG UI & Icons**: [15+ Free Browser Demos](https://small-hours-assets.vercel.app/playground) · [Free Download Library](https://small-hours-assets.vercel.app/free)
