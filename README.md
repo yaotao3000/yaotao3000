@@ -16,6 +16,14 @@
 
 [**Small Hours SDK v2.3.0**](https://github.com/yaotao3000/small-hours-rpg-starter-kit/releases/tag/v2.3.0) · [Developer handbook](https://github.com/yaotao3000/small-hours-rpg-starter-kit/blob/v2.3.0/docs/00-HANDBOOK-INDEX.md) · [Free asset library](https://small-hours-assets.vercel.app/free)
 
+## Free Browser Dev Tools (Zero Install, 100% Local)
+
+Your files stay on your device.
+
+- [PBR ORM / ARM / Unity Mask Map Channel Packer](https://small-hours-assets.vercel.app/tools/orm-channel-packer) — Pack texture channels into a lossless PNG for Unreal Engine 5, Godot 4 or Unity 6.
+- [28mm / 32mm Tabletop Scale & Grid Calculator](https://small-hours-assets.vercel.app/tools/tabletop-scale-calculator) — Get the scale percentage for your resin or FDM slicer and count tiles and walls for Kill Team or other wargaming tables.
+- [Pixel Sprite Sheet Slicer & Live Animator](https://small-hours-assets.vercel.app/tools/sprite-sheet-animator) — Slice a PNG sheet, preview a loop and export Godot 4 SpriteFrames (`.tres`) or JSON.
+
 ## Interactive 3D showcases
 
 Rotate three sample models in each showcase. Switch a longship from autumn to winter or see a jade altar by torchlight.
