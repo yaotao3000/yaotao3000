@@ -20,9 +20,12 @@
 
 Your files stay on your device.
 
-- [PBR ORM / ARM / Unity Mask Map Channel Packer](https://small-hours-assets.vercel.app/tools/orm-channel-packer) — Pack texture channels into a lossless PNG for Unreal Engine 5, Godot 4 or Unity 6.
-- [28mm / 32mm Tabletop Scale & Grid Calculator](https://small-hours-assets.vercel.app/tools/tabletop-scale-calculator) — Get the scale percentage for your resin or FDM slicer and count tiles and walls for Kill Team or other wargaming tables.
-- [Pixel Sprite Sheet Slicer & Live Animator](https://small-hours-assets.vercel.app/tools/sprite-sheet-animator) — Slice a PNG sheet, preview a loop and export Godot 4 SpriteFrames (`.tres`) or JSON.
+| Tool | What it does |
+| --- | --- |
+| [PBR ORM / ARM / Unity Mask Map Channel Packer](https://small-hours-assets.vercel.app/tools/orm-channel-packer) | Pack texture channels into a lossless PNG for Unreal Engine 5, Godot 4 or Unity 6. |
+| [28mm / 32mm Tabletop Scale & Grid Calculator](https://small-hours-assets.vercel.app/tools/tabletop-scale-calculator) | Get the scale percentage for your resin or FDM slicer and count tiles and walls for Kill Team or other wargaming tables. |
+| [Pixel Sprite Sheet Slicer & Live Animator](https://small-hours-assets.vercel.app/tools/sprite-sheet-animator) | Slice a PNG sheet, preview a loop and export Godot 4 SpriteFrames (`.tres`) or JSON. |
+| [3D Texel Density & LOD Triangle Budget Calculator](https://small-hours-assets.vercel.app/tools/texel-density-calculator) | Calculate texel density, compare BC7 and ASTC VRAM usage, and plan LOD0–2 triangle budgets for UE5, Unity 6 and Godot 4. |
 
 ## Interactive 3D showcases
 
