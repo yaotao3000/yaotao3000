@@ -68,5 +68,6 @@ Browse [77 live tabletop STL listings (26 worlds · 688 watertight STLs + free 3
 | [CGTrader · 3D-print STLs](https://www.cgtrader.com/jamesyao64) | 10 tabletop series, from modular dungeon tiles to samurai miniatures |
 | [itch.io](https://yaotao3000.itch.io/) | RPG UI, painted icons, PSX environments, characters and music |
 | [Brand Hub · Interactive 3D demos](https://small-hours-assets.vercel.app/) | Rotate models, switch finishes and open the free library |
+| [Discord · Small Hours Community](https://discord.gg/qF94qQgMEW) | Free shader drops, Godot/Unity/UE support, showcase & early sale alerts |
 | [Bluesky](https://bsky.app/profile/smallhoursassets.bsky.social) | New releases and work in progress |
 | [YouTube](https://www.youtube.com/@smallhoursassets) | Model turntables and game asset demos |
